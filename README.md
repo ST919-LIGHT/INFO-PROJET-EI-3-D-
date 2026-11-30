@@ -56,7 +56,7 @@ La figure 1 présente le dispositif. Le capteur RFID lit la carte de l'étudiant
 
 ## Planning prévisionnel
 
-![Tableau du planning prévisionnel](Semaine.png "Tableau du planning prévisionnel")
+![Tableau du planning prévisionnel](Semainee.png "Tableau du planning prévisionnel")
 
 *Figure 2. Tableau du planning prévisionnel*
 
