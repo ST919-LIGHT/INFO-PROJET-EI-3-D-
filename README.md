@@ -49,7 +49,7 @@ La figure 1 présente le dispositif. Le capteur RFID lit la carte de l'étudiant
 |:---: |:------ |:------------ |:-------------- |:------: |
 | 1 | Lire la carte | Le capteur RFID lit l'identifiant de la carte de l'étudiant et le transmet au Raspberry Pi | Carte, capteur RFID, Raspberry Pi | 1 |
 | 2 | Enregistrer le passage | Le Raspberry Pi vérifie que l'étudiant est inscrit au cours, puis enregistre son entrée ou sa sortie avec l'heure dans la base de données | Raspberry Pi, base de données | 1 |
-| 3 | Signaler le résultat | La LED s'allume en vert, orange ou rouge selon le résultat de la lecture, et le buzzer retentit en cas de refus | Raspberry Pi, LED, buzzer | 1 |
+| 3 | Signaler le résultat | La LED s'allume en vert, orange ou rouge selon le résultat de la lecture, et le buzzer retentit en cas de refus | Raspberry Pi, LED, buzzer, base de données | 1 |
 | 4 | Afficher les présents | Lorsque l'enseignant consulte le site web, il peut voir la liste des étudiants présents à partir de la base de données | Enseignant, site web, base de données | 1 |
 | 5 | Annuler la sortie | L'enseignant clique sur le bouton d'annulation à côté du nom de l'étudiant pour supprimer son heure de sortie dans la base de données | Enseignant, site web, base de données | 2 |
 | 6 | Changer de cours | Quand le cours est terminé, l'enseignant peut réinitialiser le boîtier et initialiser une nouvelle séance dans la base de données | Enseignant, site web, Raspberry Pi, base de données | 2 |
